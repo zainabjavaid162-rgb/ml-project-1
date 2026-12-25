@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.dcm
+*.xlsx
+*.csv
+*.npz
+*.npy
+*.pt
+*.pth
+*.joblib
+outputs/
+data/

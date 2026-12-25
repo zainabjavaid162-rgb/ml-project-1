@@ -1,0 +1,12 @@
+-r requirements.txt
+pandas
+scikit-learn
+torch
+torchvision
+pydicom
+openpyxl
+pylibjpeg
+pylibjpeg-libjpeg
+pylibjpeg-openjpeg
+joblib
+threadpoolctl
